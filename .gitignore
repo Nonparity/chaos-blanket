@@ -1,0 +1,6 @@
+# Sauvegardes personnelles : ne jamais publier dans le dépôt public.
+*sauvegarde*.json
+*backup*.json
+*_historique.pdf
+.DS_Store
+Thumbs.db
