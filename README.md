@@ -1,3 +1,28 @@
+# Chaos Blanket — v1.4.1
+
+- Estimateur : affichage simultané du poids (g) et du métrage (m) pour la couverture entière, avec et sans marge, et pour les étapes acceptées. Les conversions utilisent le rapport m/g de chaque fil.
+- Les totaux partiels sont explicitement signalés si des métadonnées manquent. La répartition selon les rangées demeure indicative.
+- Modèle de sauvegarde inchangé; mise à jour du cache PWA.
+
+---
+
+# Chaos Blanket — v1.4.0
+
+## Nouveautés v1.4
+
+- Génération multicolore : en mode par défaut, réutilisation minimale des couleurs de la dernière étape seulement. Les couleurs d’un même motif doivent être distinctes. Chaque couleur du brouillon peut également être relancée séparément.
+- Point de riz : variantes unie, bicolore et tricolore explicitement nommées; les projets des versions précédentes sélectionnant la variante unie migrent vers la variante bicolore. L’historique reste intact.
+- Correction manuelle des couleurs historiques, sans effacer les notes; conversion des variantes du point de riz si le cycle de rangées le permet.
+- Zoom des illustrations et de la couverture; accès aux motifs depuis chaque bande agrandie.
+- Estimateur de fil par surface d’échantillon, avec ventilation provisoire par couleur, marge et conversion en pelotes selon métadonnées.
+- Onglet À propos : version et liste des fonctionnalités.
+
+Source pour les variantes du point de lin : https://www.craftsy.com/post/crochet-linen-stitch et https://www.lovecrafts.com/en-us/blogs/articles-us/crochet-moss-stitch-tutorial.
+
+Les estimations ne constituent pas une garantie de consommation; utiliser un échantillon représentatif.
+
+---
+
 # Chaos Blanket — v1.3
 
 Atelier de création de couvertures au crochet : tirages aléatoires contrôlés, catalogue de 93 fiches (86 admissibles au tirage), collection de couleurs, projets multiples et historique. Version publique pour GitHub Pages, installable en PWA (Progressive Web App).
