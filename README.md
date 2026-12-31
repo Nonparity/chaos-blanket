@@ -1,4 +1,4 @@
-# Chaos Blanket — v1.2
+# Chaos Blanket — v1.3
 
 Atelier de création de couvertures au crochet : tirages aléatoires contrôlés, catalogue de 93 fiches (86 admissibles au tirage), collection de couleurs, projets multiples et historique. Version publique pour GitHub Pages, installable en PWA (Progressive Web App).
 
@@ -72,3 +72,24 @@ Toute personne peut consulter l'application et son code source. Aucune authentif
 Aucune licence de redistribution n'a été choisie : la visibilité publique ne constitue pas une autorisation générale de redistribution ou modification. Le propriétaire peut ajouter une licence ultérieurement.
 
 Les illustrations de points sont schématiques. Les contraintes de largeur et de tension restent à vérifier selon le patron. Le navigateur peut effacer le stockage et le cache; les exports JSON restent essentiels. Les tests sur de véritables appareils iOS/Android restent à effectuer.
+
+## Version 1.3 — notes et collection de fils
+
+- Chaque étape acceptée possède des notes indépendantes (ajout, modification, suppression).
+- Les notes sont incluses dans les sauvegardes JSON, l'historique copié et le PDF.
+- Les couleurs disposent de métadonnées facultatives : marque, gamme, catégorie 0–7, crochet recommandé en mm, composition, poids et longueur de la pelote, échantillon crochet, référence de teinte et lot.
+- Le catalogue embarqué `YARNS` contient 11 références de Loops & Threads, Bernat et Caron. Les champs préremplis sont éditables et chaque référence possède un lien source. Le catalogue est un échantillon, pas un inventaire exhaustif; contrôler les étiquettes. Aucune API distante n'est appelée.
+- Les données des étapes acceptées sont des instantanés : les modifications ultérieures de la collection ne changent pas l'historique. Les nouvelles métadonnées ne filtrent pas les tirages.
+- Le schéma passe à 3; les schémas 1 et 2 sont migrés automatiquement avec la même clé `chaos-blanket-v1`. Exporter un JSON avant la mise à jour, conserver le même domaine et chemin. Les anciennes versions ne lisent pas les sauvegardes v3.
+- Pour publier la mise à jour : remplacer `index.html` et `sw.js` (et ce README). Conserver le manifest, les icônes et le reste du dépôt. Ne pas supprimer le fichier LICENSE existant. Le cache PWA passe à 1.3.0. Fermer les onglets et fenêtres de l'application, puis rouvrir en ligne pour permettre la mise à jour.
+
+### Sources du catalogue
+
+- Michaels Canada : fiches Soft Classic Solid et Classic Cotton.
+- Ravelry : fiche Impeccable Mouline / Solids (format 4,5 oz; vérifier les variantes).
+- Yarnspirations : Bernat Blanket, Baby Blanket, Super Value; Caron Simply Soft, One Pound, Cakes, All Day Cotton.
+- Les URL exactes sont intégrées à chaque entrée `YARNS` dans `index.html`. Consultation : 30 décembre 2026.
+
+### Validation
+
+Syntaxe JavaScript et parcours UI Chromium à 390 px (document injecté, stockage simulé) : ajout depuis le catalogue, création de deux notes, modification, suppression, restauration et génération PDF / texte. La navigation réseau de Chromium est bloquée dans l'environnement de test; l'installation PWA réelle et les appareils physiques iOS/Android restent à vérifier.

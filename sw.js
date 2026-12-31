@@ -1,6 +1,6 @@
 'use strict';
 // Incrémenter RELEASE à chaque publication modifiant les fichiers mis en cache.
-const RELEASE = '1.2.0';
+const RELEASE = '1.3.0';
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = `chaos-blanket:${SCOPE}:`;
 const CACHE = `${CACHE_PREFIX}${RELEASE}`;
