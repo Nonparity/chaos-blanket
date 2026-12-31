@@ -1,6 +1,13 @@
-# Chaos Blanket — v1.4.3
+# Chaos Blanket — v1.4.4
 
 ## Historique des versions
+
+### 1.4.4 — Correctifs de stabilité
+
+- Correction d’une régression v1.4.3 qui empêchait l’affichage des tirages et de l’onglet À propos.
+- Restauration de l’avertissement de réutilisation minimale des couleurs et de l’historique complet des versions.
+- Conservation de l’aide illustrée et clarification de l’exemple du calculateur.
+- Tests de non-régression des onglets, tirages, notes, aide, estimation et restauration de sauvegarde.
 
 ### 1.4.3 — Aide illustrée pour le calculateur de fil
 
@@ -82,7 +89,7 @@ Atelier de création de couvertures au crochet : tirages aléatoires contrôlés
 ```bash
 git init -b main
 git add .
-git commit -m "Initial release - Chaos Blanket v1.4.3"
+git commit -m "Initial release - Chaos Blanket v1.4.4"
 git remote add origin https://github.com/VOTRE_UTILISATEUR/chaos-blanket.git
 git push -u origin main
 ```
