@@ -1,6 +1,13 @@
-# Chaos Blanket — v1.4.2
+# Chaos Blanket — v1.4.3
 
 ## Historique des versions
+
+### 1.4.3 — Aide illustrée pour le calculateur de fil
+
+- Ajout d’un bouton **Aide** dans l’onglet **Quantité approximative de fil**.
+- Popup pédagogique avec schémas simples pour montrer comment mesurer l’échantillon, saisir les dimensions finales et lire le résultat.
+- Exemple concret pas à pas avec calcul en grammes, conversion en mètres et estimation du nombre de pelotes.
+- Rappel clair des limites de l’estimation : tension, points, bordures, pertes et marge de sécurité.
 
 ### 1.4.2 — Historique des versions
 
@@ -75,7 +82,7 @@ Atelier de création de couvertures au crochet : tirages aléatoires contrôlés
 ```bash
 git init -b main
 git add .
-git commit -m "Initial release - Chaos Blanket v1.4.2"
+git commit -m "Initial release - Chaos Blanket v1.4.3"
 git remote add origin https://github.com/VOTRE_UTILISATEUR/chaos-blanket.git
 git push -u origin main
 ```
